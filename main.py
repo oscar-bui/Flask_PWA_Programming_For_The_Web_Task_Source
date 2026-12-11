@@ -1,27 +1,47 @@
-from flask import Flask
-from flask import render_template
-from flask import request
-import database_manager as dbHandler
+from flask import Flask, render_template
 
 app = Flask(__name__)
 
+items = [
+    "Armor-Piercing Rounds",
+    "Backup Magazine",
+    "Bison Steak",
+    "Bundle of Fireworks",
+    "Bustling Fungus",
+    "Cautious Slug",
+    "Crowbar",
+    "Energy Drink",
+    "Focus Crystal",
+    "Gasoline",
+    "Item Scrap, White",
+    "Lens-Maker's Glasses",
+    "Medkit",
+    "Monster Tooth",
+    "Paul's Goat Hoof",
+    "Personal Shield Generator",
+    "Repulsion Armor Plate",
+    "Rusted Key",
+    "Soldier's Syringe",
+    "Sticky Bomb",
+    "Stun Grenade",
+    "Topaz Brooch",
+    "Tougher Times",
+    "Tri-Tip Dagger",
+    "Warbanner"
+]
 
-@app.route("/index.html", methods=["GET"])
-@app.route("/", methods=["POST", "GET"])
-def index():
-    return render_template("/index.html", content=dbHandler.listExtension())
+@app.route("/")
+def home():
+    return render_template("index.html", items=items)
 
+@app.route("/<item>")
+def item_page(item):
+    for name in items:
+        if item == name.replace(" ", "_"):
+            return render_template(item + ".html")
 
-@app.route("/add.html", methods=["POST", "GET"])
-def add():
-    if request.method == "POST":
-        email = request.form["email"]
-        name = request.form["name"]
-        dbHandler.insertContact(email, name)
-        return render_template("/add.html", is_done=True)
-    else:
-        return render_template("/add.html")
+    return "Item not found", 404
 
 
 if __name__ == "__main__":
-    app.run(debug=True, host="0.0.0.0", port=5000)
+    app.run(debug=True, host="127.0.0.1", port=5000)
