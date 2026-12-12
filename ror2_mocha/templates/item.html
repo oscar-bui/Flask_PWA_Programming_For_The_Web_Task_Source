@@ -1,0 +1,25 @@
+{% extends 'layout.html' %}
+{% block title %}{{ item.name }}{% endblock %}
+{% block content %}
+<p><a href="{{ url_for('home') }}">← Back to catalogue</a></p>
+<h1>{{ item.name }}</h1>
+<p><small>{{ item.category }}</small></p>
+
+<article>
+    <h2>
+        Effect
+    </h2>
+    <p>{{ item.effect }}</p>
+    <h2>
+        Stacking
+    </h2>
+    <p>{{ item.stacking }}</p>
+    <h2>
+        Stack type
+    </h2>
+    <p>{{ item.stack_type }}</p>
+</article>
+<p>
+    <small>Game statistics may change in future updates.</small>
+</p>
+{% endblock %}

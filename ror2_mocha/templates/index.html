@@ -1,0 +1,24 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+
+<h1>Common items</h1>
+<p>Browse the base-game common item catalogue.</p>
+
+<h2>Catalogue</h2>
+<p>{{ items|length }} items</p>
+
+{% for item in items %}
+<article>
+    <h3>
+        <a href="{{ url_for('item_page', item=item.slug) }}">
+            {{ item.name }}
+        </a>
+    </h3>
+    <p><small>{{ item.category }}</small></p>
+    <p>{{ item.effect }}</p>
+    <p>{{ item.stacking }}</p>
+</article>
+{% endfor %}
+
+{% endblock %}rewgergre

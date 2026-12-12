@@ -1,0 +1,26 @@
+slug,name,category,effect,stacking,stack_type
+Armor-Piercing_Rounds,Armor-Piercing Rounds,Damage,+20% damage against bosses.,+20% damage per additional stack.,Linear
+Backup_Magazine,Backup Magazine,Utility,+1 secondary skill charge.,+1 charge per additional stack.,Linear
+Bison_Steak,Bison Steak,Defense,+25 maximum HP.,+25 maximum HP per additional stack.,Linear
+Bundle_of_Fireworks,Bundle of Fireworks,Damage,Launch 8 homing fireworks when using an interactable.,+4 fireworks per additional stack.,Linear
+Bustling_Fungus,Bustling Fungus,Healing,"While stationary, heal nearby allies for 4.5% of maximum HP per second within 3 m.",+1.5 m radius and +2.25% maximum HP healed per second per additional stack.,Linear
+Cautious_Slug,Cautious Slug,Healing,+3 HP regeneration per second outside combat.,+3 HP/s per additional stack.,Linear
+Crowbar,Crowbar,Damage,+75% damage against targets at or above 90% HP.,+75% damage per additional stack.,Linear
+Energy_Drink,Energy Drink,Movement,+25% sprint speed.,+25% sprint speed per additional stack.,Linear
+Focus_Crystal,Focus Crystal,Damage,+20% damage to targets within 13 m.,+20% damage per additional stack.,Linear
+Gasoline,Gasoline,Damage,Defeated enemies ignite nearby enemies within 12 m.,+4 m radius per additional stack; burn damage also increases.,Linear
+"Item_Scrap,_White","Item Scrap, White",Utility,Exchange at a common-item printer. No passive bonus.,+1 scrap per additional stack.,None
+Lens-Maker's_Glasses,Lens-Maker's Glasses,Damage,+10% critical hit chance.,"+10 percentage points of critical hit chance per additional stack, up to 100%.",Linear
+Medkit,Medkit,Healing,Heal 20 HP + 5% of maximum HP 2 seconds after taking damage.,+5% of maximum HP healed per additional stack.,Linear
+Monster_Tooth,Monster Tooth,Healing,Defeated enemies drop a pickup that heals 8 HP + 2% of maximum HP.,+2% of maximum HP healed per additional stack.,Linear
+Paul's_Goat_Hoof,Paul's Goat Hoof,Movement,+14% movement speed.,+14% movement speed per additional stack.,Linear
+Personal_Shield_Generator,Personal Shield Generator,Defense,Gain a rechargeable shield equal to 8% of maximum HP.,+8% of maximum HP as shield per additional stack.,Linear
+Repulsion_Armor_Plate,Repulsion Armor Plate,Defense,-5 damage taken per hit (minimum 1).,-5 damage taken per additional stack (minimum 1).,Linear
+Rusted_Key,Rusted Key,Utility,Unlock a hidden item cache; consumes one key.,+1 cache use per additional stack.,Consumable
+Soldier's_Syringe,Soldier's Syringe,Damage,+15% attack speed.,+15% attack speed per additional stack.,Linear
+Sticky_Bomb,Sticky Bomb,Damage,5% chance on hit to trigger a delayed explosion.,+5 percentage points of activation chance per additional stack.,Linear
+Stun_Grenade,Stun Grenade,Damage,Chance on hit to briefly stun an enemy.,Increased stun chance per additional stack (diminishing returns).,Hyperbolic
+Topaz_Brooch,Topaz Brooch,Defense,Gain 15 temporary barrier HP on kill.,+15 barrier HP per additional stack.,Linear
+Tougher_Times,Tougher Times,Defense,"Chance to block damage, unaffected by luck.",Increased block chance per additional stack (diminishing returns).,Hyperbolic
+Tri-Tip_Dagger,Tri-Tip Dagger,Damage,10% chance on hit to inflict damage over time.,+10 percentage points of activation chance per additional stack.,Linear
+Warbanner,Warbanner,Utility,"On level-up or teleporter activation, create a 16 m zone granting +30% movement and attack speed.",+8 m radius per additional stack.,Linear

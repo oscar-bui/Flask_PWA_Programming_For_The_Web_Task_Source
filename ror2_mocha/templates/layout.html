@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1e1e2e">
+    <title>{% block title %}Common Item Catalogue{% endblock %} | Risk of Rain 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+    <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</head>
+<body>
+    <a id="skip-link" href="#main">Skip to content</a>
+    <header>
+        <p>
+            <strong>
+                Risk of Rain 2 Item Wiki
+            </strong>
+        </p>
+        <nav aria-label="Main navigation">
+            <a href="{{ url_for('home') }}">Catalogue</a>
+            <a href="{{ url_for('about') }}">About</a>
+        </nav>
+    </header>
+    <main id="main" tabindex="-1">
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <p>
+            Unofficial fan catalogue · Base game only
+        </p>
+        <p id="connection-status" role="status"></p>
+    </footer>
+</body>
+</html>
